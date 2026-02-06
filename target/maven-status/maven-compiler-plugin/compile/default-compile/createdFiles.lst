@@ -1,0 +1,11 @@
+Controller\VotacaoReal.class
+Interfaces\IObservadorVoto.class
+View\Resultado.class
+Interfaces\IRegistroDeVoto.class
+Model\Enquete.class
+app\Main.class
+Interfaces\IVotacao.class
+Model\GerenciadorNotificacao.class
+Model\RegistroDeVotos.class
+Model\RegistroEmBd.class
+Controller\ProxyProtecao.class
