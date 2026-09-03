@@ -283,6 +283,7 @@ A proposta foi além da criação de um sistema funcional, buscando aplicar conc
 ## 👨‍💻 Autores
 
 **Matheus Henrique Fernandes Martins**
+
 **Leandro Davi Borges Costa**
 
 ---
